@@ -4,9 +4,11 @@
 
 # Hi, I'm Tolib 👋
 
-**Full-Stack Developer** · Python · FastAPI
+**Python Backend Developer** · FastAPI · PostgreSQL
 
-Junior Full-Stack Developer with hands-on experience in a real B2B environment. I build backend services and APIs with Python and FastAPI, and the interfaces that work with them. I focus on clean architecture, maintainable code, and reliable solutions. Currently working at GTS, where I also completed my internship.
+I build backend services and APIs with Python and FastAPI. On a B2B travel booking platform I built 9+ integrations with airline and hotel suppliers — from studying each supplier's API to a working search and booking flow.
+
+I also build B2C products end to end. My own project, **[Chair](https://github.com/taltolib/chair)**, is a booking platform for barbershops inside Telegram: online booking for clients and a workspace for barbers with schedules and reports. It is live in a real barbershop.
 
 ---
 
